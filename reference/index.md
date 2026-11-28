@@ -73,3 +73,5 @@
   [`llrs_rstudio_default()`](https://llrs.github.io/rutils/reference/rstudio_config.md)
   [`llrs_rstudio_restore()`](https://llrs.github.io/rutils/reference/rstudio_config.md)
   : Switch between Rstudio configurations.
+- [`use_date()`](https://llrs.github.io/rutils/reference/use_date.md) :
+  Use date
